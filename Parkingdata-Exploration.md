@@ -21,11 +21,15 @@ Most variables aren't that interesting but when I used the datavisualisation opt
 
 It turns out it was on Saturdays in december on avarage.
 
+After that I used the StartDateTimeFrame 
+
 # Open Data Parkeren: GPS-COÖRDINATEN PARKEERLOCATIE
-I looked what variables were in this dataset and it contained Latitude and Longtitude variables. In the Datavisualisation 2 course I had experimented with some datavis tools to visualise locations on a map. I used Kepler.gl to make this quick visualitation of the dencity of car parks around the Netherlands.
+I looked what variables were in this dataset and it contained Latitude and Longitude variables. In the Datavisualisation 2 course I had experimented with some datavis tools to visualise locations on a map. I used Kepler.gl to make this quick visualitation of the dencity of car parks around the Netherlands.
 
 <img src="https://i.imgur.com/COk9Nkj.png" alt="drawing" width="400"/>
 <img src="https://i.imgur.com/mvWhSMi.png" alt="drawing" width="400"/>
+
+The same kind of maps can be created with the datasets "GEO Carpool" and "GEO Garages" because they also include Latitude and Longitude variables.
 
 
 
