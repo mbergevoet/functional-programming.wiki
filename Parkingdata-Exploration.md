@@ -17,4 +17,14 @@ This dataset had 11 different colomns. They are all either numerical or textual 
 
 Most variables aren't that interesting but when I used the datavisualisation option for the dataset that the RDW provedes I could see DayTimeFrame is usesfull. With this variable you can use other variables to see what was the most or longest on what day. In the example below I used it the see on what day the parking time was the longest. 
 
+![](https://i.imgur.com/HsZ5E2t.png)
+
+It turns out it was on Saturdays in december on avarage.
+
+# Open Data Parkeren: GPS-COÖRDINATEN PARKEERLOCATIE
+I looked what variables were in this dataset and it contained Latitude and Longtitude variables. In the Datavisualisation 2 course I had experimented with some datavis tools to visualise locations on a map. I used Kepler.gl to make this quick visualitation of the dencity of car parks around the Netherlands.
+
+![](https://i.imgur.com/COk9Nkj.png)
+
+
 
