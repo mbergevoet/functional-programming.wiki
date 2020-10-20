@@ -1,0 +1,2 @@
+For the functional programming assignemet I'm making a datavisualistion (tool) for De Volkskrant newspaper. This visualisation has to be about parking but inside that spectrum I can choose any subject I like. There are plenty of datasets I can choose from which are provided by the RDW.
+I have to clean up the data using Javascript and eventually use the D3 library and a framework to make the final visualisation.
