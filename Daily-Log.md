@@ -1,8 +1,10 @@
-# Tuesday October 20th
+# Standup meetings
 
-# Wednessday October 21st
+## Tuesday October 20th
 
-# Thursday October 22nd
+## Wednessday October 21st
 
-# Friday October 23rd
+## Thursday October 22nd
+
+## Friday October 23rd
 
